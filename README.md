@@ -1,4 +1,4 @@
-# FLFG RenIt, from the model to the cockpit (V6.2, submission)
+# FLFG RenIt, from the model to the cockpit (V6.3, submission)
 
 Which renovation adds value in each apartment, and where should this year's capital go?
 The notebooks 01 to 04 turn the IFC models and the Excel sources in `data/` into one data source, `output/data.xlsx`.
@@ -12,7 +12,7 @@ The cockpit reads this file and nothing else.
 | Notebook 03 curated | `notebooks/03_curated.ipynb` |
 | Notebook 04 quality gate | `notebooks/04_quality_gate.ipynb` |
 | One data source, written by the notebooks | `output/data.xlsx` |
-| Dashboard | Streamlit URL: see `DASHBOARD_URL.txt` |
+| Dashboard | https://flfg-renit.streamlit.app/ (sign in `pm` or `family`) |
 
 ## Online cockpit (Streamlit Community Cloud)
 1. Push this folder to a GitHub repository. `.gitignore` keeps the passwords file and local folders out.

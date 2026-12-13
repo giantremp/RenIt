@@ -1,2 +1,3 @@
-Dashboard (Streamlit): <URL after deployment>
+Dashboard (Streamlit): https://flfg-renit.streamlit.app/
+Code on GitHub: https://github.com/giantremp/RenIt
 Sign in: Portfolio management pm, Family family
