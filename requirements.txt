@@ -1,0 +1,11 @@
+ifcopenshell>=0.8
+pandas>=2.2
+numpy
+openpyxl
+matplotlib
+ipykernel
+nbconvert
+streamlit>=1.50
+plotly>=5.24
+pyarrow
+python-calamine      # optional, reads data.xlsx about 7 times faster

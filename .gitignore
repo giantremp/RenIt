@@ -1,0 +1,9 @@
+# local only
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+data/_archive/
+data/cockpit_settings.json
+output/runs/

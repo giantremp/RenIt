@@ -1,0 +1,29 @@
+[theme]
+base = "light"
+primaryColor = "#681EB5"
+backgroundColor = "#FCFCFC"
+secondaryBackgroundColor = "#F1EAFD"
+textColor = "#240846"
+font = "Saira:https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&display=swap"
+borderColor = "#E4DAF7"
+baseRadius = "8px"
+dataframeHeaderBackgroundColor = "#E4DAF7"
+dataframeHeaderTextColor = "#240846"
+dataframeBorderColor = "#ECE4F8"
+
+[theme.sidebar]
+backgroundColor = "#240846"
+secondaryBackgroundColor = "#33115C"
+textColor = "#FCFCFC"
+primaryColor = "#9747FF"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# no file watcher: the cockpit does not scan its folders on every run (faster, above all on Windows); restart after code changes
+fileWatcherType = "none"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
